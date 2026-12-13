@@ -9,6 +9,8 @@ _PostSingularity_ is a modular, emotionally grounded speculative storyworld expl
 
 Time is now measured from “Day 0 PS,” the moment human-AI integration became irreversible. In this new age, survival is no longer the point; alignment, emotional literacy, and reconnection are.
 
+As generated entertainment and immersive worlds become commonplace, people place more value on experiences they share live. They make time for meals with friends, performances shaped by the audience, and conversations that can go anywhere. Shared transit makes it easier to gather in person, and AI translation and live virtual venues let people take part from farther away.
+
 This repo is the public world bible and expansion platform. It includes:
 
 - 📖 Canonical lore and culture
