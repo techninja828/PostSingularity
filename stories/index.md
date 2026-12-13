@@ -3,6 +3,9 @@ Tags: [index], [stories]
 
 Deeper explorations of the PS world, each focusing on a single moment.
 
+- **[The Street That Came Loose](./the-street-that-came-loose.md)**
+  Arin has two minutes to keep an underwater street from sinking with eleven people inside.
+
 - **[Arin's Dive at the Submerged Archives](./arins-dive-at-the-submerged-archives.md)**
   Arin searches drowned vaults for memories and lost tech.
 
